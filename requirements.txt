@@ -1,0 +1,8 @@
+altair
+numpy
+pandas
+scikit-learn
+scikit-surprise
+streamlit
+streamlit-aggrid
+tensorflow
